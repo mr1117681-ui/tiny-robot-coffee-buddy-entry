@@ -1,0 +1,8 @@
+node_modules/
+output/
+run-output/
+*.png
+!entry.png
+test-screenshots/
+screenshots/
+.DS_Store
